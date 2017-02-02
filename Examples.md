@@ -1,4 +1,4 @@
-Here are presented code snippets for different xgs API features.
+Here are presented code snippets for different xgs API features.   
 1. [[Triangle|examples#1-triangle]]
 
 ## 1. Triangle
